@@ -1,0 +1,68 @@
+# أشياء لا تعرفها عن الأحساء
+
+> دليل مستقل عن محافظة الأحساء في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ الواحة.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://ahsa.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [أسواق الأحساء الشعبية](https://ahsa.naifalduraywish.com/weekly-markets.html): نحو 36 سوقًا أسبوعيًا في الواحة، وهذي أشهرها بأيامها.
+- [وين أفطر في الأحساء؟](https://ahsa.naifalduraywish.com/breakfast.html): من البلاليط والخبز الأحمر إلى الكبدة والعريكة.
+- [وين آكل أكل حساوي في الأحساء؟](https://ahsa.naifalduraywish.com/hasawi-food.html): تسعة أماكن للأكل الحساوي، وستة أطباق تعرفها قبل ما تطلب.
+- [مقاهي الأحساء](https://ahsa.naifalduraywish.com/cafes.html): في بيت قديم، أو عند محمصة، أو مكان هادئ تذاكر فيه.
+- [وين تروح بالليل في الأحساء؟](https://ahsa.naifalduraywish.com/night.html): وش يفتح بعد المغرب، ولين متى.
+- [وين أودي العيال في الأحساء؟](https://ahsa.naifalduraywish.com/kids.html): صالات مسقوفة للحر، ومنتزهات للشتاء، ومعالم يحبونها.
+- [برنامج يوم واحد في الأحساء بالساعات (وخطة يومين)](https://ahsa.naifalduraywish.com/one-day.html): رتبناها على أوقات الفتح، حتى ما توصل مكان وهو مقفل.
+- [أفضل وقت لزيارة الأحساء وفعاليات شتاء 2027](https://ahsa.naifalduraywish.com/best-time.html): من أكتوبر إلى مارس، والباقي للي يتحمّل الحر.
+- [هدايا الأحساء](https://ahsa.naifalduraywish.com/gifts.html): أشياء من صنع الأحساء نفسها، ووين تلقاها.
+- [البشت الحساوي](https://ahsa.naifalduraywish.com/bisht.html): صنعة تتوارثها أسر الأحساء، وسجّلتها اليونسكو.
+- [الخبز الأحمر الحساوي](https://ahsa.naifalduraywish.com/red-bread.html): ريحته تسبقه، ولونه من ماء الخلاص.
+- [الرز الحساوي](https://ahsa.naifalduraywish.com/hasawi-rice.html): ينبت بين النخيل، ويُحصد باليد في الشتاء.
+- [تمور الأحساء](https://ahsa.naifalduraywish.com/dates.html): 2.5 مليون نخلة، والخلاص سيّد المجلس.
+- [اللومي الحساوي](https://ahsa.naifalduraywish.com/hasawi-lemon.html): قشرة رقيقة، وعصير كثير، وريحة ما تنسى.
+- [ليش الأحساء في قائمة اليونسكو؟](https://ahsa.naifalduraywish.com/unesco-oasis.html): الواحة كلها هي الأثر: نخل وعيون وقصور وسوق وبحيرة.
+- [وين تقع الأحساء وليش سميت بهذا الاسم؟](https://ahsa.naifalduraywish.com/about-ahsa.html): أكبر محافظة في المملكة، واسمها جاء من الماء.
+- [مطاعم عوائل في الأحساء](https://ahsa.naifalduraywish.com/family-restaurants.html): اخترناها لأن فيها مكانًا للعيال وراحة للكبار.
+- [اللهجة الحساوية](https://ahsa.naifalduraywish.com/hasawi-dialect.html): ثماني سمات تسمعها، وبعضها يختلف من مكان لمكان.
+
+## معالم
+- [جبل القارة في الأحساء](https://ahsa.naifalduraywish.com/jabal-qarah.html): ممرات بين صخور عالية، حرارتها حول 20 درجة حتى في عز الصيف.
+- [سوق القيصرية بالأحساء](https://ahsa.naifalduraywish.com/qaisariya-market.html): ممرات مسقوفة وقرابة 420 حانوتًا، من البشوت إلى العطارة.
+- [قصر إبراهيم ومسجد القبة في الهفوف](https://ahsa.naifalduraywish.com/ibrahim-palace.html): قلعة من الطين فيها مسجد بقبة كبيرة، عمرها أكثر من أربعة قرون.
+- [مسجد جواثا في الأحساء](https://ahsa.naifalduraywish.com/jawatha-mosque.html): مسجد صغير بين النخل والرمل، وقصته أكبر من مبناه.
+- [مساجد الأحساء التاريخية](https://ahsa.naifalduraywish.com/historic-mosques.html): أربعة مساجد، أقدمها من السنة السابعة للهجرة.
+- [بيت البيعة في الهفوف](https://ahsa.naifalduraywish.com/bayaa-house.html): بيت قديم تشوفه في أقل من ساعة، وفيه لحظة غيّرت تاريخ الأحساء.
+- [حي الكوت في الهفوف](https://ahsa.naifalduraywish.com/kut-district.html): ستة معالم في ساعتين، وكلها على رجليك.
+- [قصور الأحساء وقلاعها](https://ahsa.naifalduraywish.com/forts.html): أربعة حصون كانت تحرس النخل والماء والطريق.
+- [ميناء العقير](https://ahsa.naifalduraywish.com/uqair.html): أقواس الميناء القديم من جهة، وشاطئ هادئ من الجهة الثانية.
+- [متاحف الأحساء](https://ahsa.naifalduraywish.com/museums.html): متحف رسمي، ومتاحف أسسها أهلها في بيوتهم.
+- [منتزه الملك عبدالله البيئي بالأحساء](https://ahsa.naifalduraywish.com/king-abdullah-park.html): بحيرة في وسطها جزيرة، ونافورة تضيء بالليل، وقرية ترجع بك إلى عام 1931.
+- [بحيرة الأصفر في الأحساء](https://ahsa.naifalduraywish.com/asfar-lake.html): اثنا عشر كيلومترًا من الماء وسط الرمل، ومحمية طبيعية منذ 2019.
+- [منتزه الأحساء الوطني](https://ahsa.naifalduraywish.com/national-park.html): 460 ألف شجرة زرعها الناس، وصارت مكان الشواء والعائلة.
+- [عيون الأحساء](https://ahsa.naifalduraywish.com/springs.html): كانت بين 60 و70 عينًا، وبقيت أسماؤها على الأحياء والطرق.
+- [قرية النخيل بالأحساء 2027](https://ahsa.naifalduraywish.com/palm-village.html): مطاعم ومسرح ومتحف للنخلة، وكلها بين النخل.
+
+## فصول الدليل
+- [الرئيسية](https://ahsa.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
+- [أسئلة عن الأحساء](https://ahsa.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم الأحساء](https://ahsa.naifalduraywish.com/landmarks.html): 22 معلمًا بمواقعها
+- [الطبيعة والواحة](https://ahsa.naifalduraywish.com/nature.html): الماء والعيون والجبل والبحيرة
+- [وين تاكل وتتقهوى](https://ahsa.naifalduraywish.com/eat.html): 53 مكانًا للأكل والقهوة
+- [السفرة الحساوية](https://ahsa.naifalduraywish.com/food.html): 20 صنفًا ومكوناتها
+- [الإنسان والسفرة والحرف](https://ahsa.naifalduraywish.com/people.html): الأطباق والحرف والوجوه
+- [الحكاية والتاريخ](https://ahsa.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الأرض والتاريخ](https://ahsa.naifalduraywish.com/history.html): الآثار وصدر الإسلام
+- [أشياء لا تعرفها](https://ahsa.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [الأحساء بالأرقام](https://ahsa.naifalduraywish.com/numbers.html): 28 رقمًا بمصادرها
+- [المسارات](https://ahsa.naifalduraywish.com/routes.html): خمس خطط جاهزة
+- [الجديد والفعاليات](https://ahsa.naifalduraywish.com/new.html): وش يصير الآن وقريبًا
+- [المجتمع والرياضة والعلم](https://ahsa.naifalduraywish.com/society.html): الأندية والمدارس والمتاحف
+- [صُنع في الأحساء](https://ahsa.naifalduraywish.com/products.html): منتجات بفكرة جديدة
+- [فصّل رحلتك](https://ahsa.naifalduraywish.com/trip.html): خطة على مقاسك
+- [جواز الأحساء](https://ahsa.naifalduraywish.com/tour.html): جولة بالأختام
+- [امشِ في الأحساء](https://ahsa.naifalduraywish.com/world.html): جولة ثلاثية الأبعاد
+- [عن الموسوعة](https://ahsa.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
