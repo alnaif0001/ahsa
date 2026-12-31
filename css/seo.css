@@ -71,6 +71,7 @@ footer.foot .by a,.by a{display:inline-block;padding:9px 0;color:inherit;opacity
 .sp .im{min-width:0;width:100%;align-self:start}.sp .im.im.ty{height:auto;overflow:hidden;overflow-wrap:anywhere;box-sizing:border-box}
 @media(max-width:759px){.sp .im.im.ty{font-size:12px;line-height:1.35;padding:4px 12%}.sp .im:has(>.pcr.ov){aspect-ratio:auto;overflow:visible}.sp .im:has(>.pcr.ov) img{aspect-ratio:1;height:auto;border-radius:var(--rs,0)}.sp .pcr.ov.ov{position:static;background:none;color:inherit;padding:5px 0 0;font-size:10.5px;opacity:.8}.sp .sty{font-size:10.5px;padding:2px 7px}}
 
+.nv-im:has(>.sty){position:relative}.nv-im>.sty{top:auto;bottom:0}
 .orn.orn{position:relative;display:grid;place-items:center;background-color:var(--palm,#0f3d2e);background-image:var(--weave);color:var(--cream)}
 .orn .on{font:400 clamp(24px,3vw,36px)/1.25 var(--disp);text-align:center;padding:0 14%;overflow-wrap:anywhere}
 .cim.orn .on{padding-top:26%}

@@ -30,7 +30,7 @@ function title(){var t=s.t?{m:'صبح',l:'ظهر',a:'عصر',n:'ليلة'}[s.t]:
 function sub(){var q=cur.q;var i=q.i.map(function(x){return IN[x]}),o=i.length?list(i):(s.k?'':'شوي من كل شي');if(q.v)o+=(o?'، ':'')+(q.v==='n'?'لأول زيارة':'أماكن ما يعرفها كثير');if(s.k)o+=(o?'، و':'')+'كل محطة تناسب الأطفال';if(q.z.length)o+=(o?'، في ':'')+list(q.z.map(function(z){return ZN[z]}));return o}
 
 /* ---- البطاقات ---- */
-function badge(p){return p.il===1?'صورة توضيحية':p.il===2?'المعلم القريب':p.img.indexOf('art/')===0?'رسم':''}
+function badge(p){return p.il===1?'صورة تعبيرية':p.il===2?'المعلم القريب':p.img.indexOf('art/')===0?'رسم':''}
 function credit(p){if(!p.cr)return'';var l=p.cr[1].map(function(x){return'<a href="'+esc(x[1])+'">'+esc(x[0])+'</a>'}).join(' · ');return'<small class="tcr">'+(p.il?'الصورة: '+esc(p.alt)+'. ':'')+'تصوير '+esc(p.cr[0])+(l?' · '+l:'')+'</small>'}
 function im(p){var b=badge(p);return'<img src="'+esc(p.img)+'" alt="'+esc(p.alt)+'" loading="lazy" decoding="async" width="600" height="450">'+(b?'<i>'+b+'</i>':'')}
 function acts(p){return'<div class="ta"><a href="'+esc(p.href)+'">'+ic(BOOK)+'حكايته</a>'+(p.map?'<a href="'+esc(p.map)+'">'+ic(PIN)+'الخريطة</a>':'')+'</div>'}
