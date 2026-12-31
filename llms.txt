@@ -66,3 +66,4 @@
 - [جواز الأحساء](https://ahsa.naifalduraywish.com/tour.html): جولة بالأختام
 - [امشِ في الأحساء](https://ahsa.naifalduraywish.com/world.html): جولة ثلاثية الأبعاد
 - [عن الموسوعة](https://ahsa.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://ahsa.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
